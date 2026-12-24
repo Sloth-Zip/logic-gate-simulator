@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logic Gate Simulator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Logic Gate Simulator</h1>
+  <p>Tap an input to switch it between 0 and 1.</p>
+  <div class="row">
+    <button id="A" type="button"></button>
+    <button id="B" type="button"></button>
+    <button id="Cin" type="button"></button>
+  </div>
+  <h2>Gates</h2>
+  <div id="gates" class="grid"></div>
+  <h2>Half adder (A + B)</h2>
+  <div id="half" class="grid"></div>
+  <h2>Full adder (A + B + Cin)</h2>
+  <div id="full" class="grid"></div>
+  <h2>Truth table</h2>
+  <div class="scroll"><table id="table"></table></div>
+</main>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
