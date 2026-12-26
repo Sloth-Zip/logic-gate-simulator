@@ -8,6 +8,8 @@ A web app for exploring basic digital electronics.
 
 **[Try it live](https://sloth-zip.github.io/logic-gate-simulator/)**
 
+[![Preview of Logic Gate Simulator](https://sloth-zip.github.io/previews/logic-gate-simulator.jpg)](https://sloth-zip.github.io/logic-gate-simulator/)
+
 ## Features
 - AND, OR, NOT, NAND, NOR, XOR and XNOR gates
 - Half adder and full adder
